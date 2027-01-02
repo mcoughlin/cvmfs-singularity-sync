@@ -667,6 +667,8 @@ ghcr.io/mattgrayling/jax-snana:latest
 ghcr.io/nuclear-multimessenger-astronomy/survey-sim:latest
 # roman-slitless — Roman WFI prism and grism spectral extraction
 ghcr.io/skyportal/roman-slitless:latest
+# gw-kn-gpu — Joint GW + kilonova inference (gw-speed-limit + FIESTA)
+ghcr.io/skyportal/gw-kn-gpu:latest
 
 #intel
 intel/oneapi-hpckit
